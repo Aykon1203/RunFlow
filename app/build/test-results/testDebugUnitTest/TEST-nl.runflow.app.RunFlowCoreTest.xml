@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="nl.runflow.app.RunFlowCoreTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-20T15:01:40" hostname="LENOVOLOQ15" time="0.064">
+  <properties/>
+  <testcase name="personalRecords_extractsFastest1kAndLongestRun" classname="nl.runflow.app.RunFlowCoreTest" time="0.051"/>
+  <testcase name="parseBleHeartRate_invalidPayloadReturnsNull" classname="nl.runflow.app.RunFlowCoreTest" time="0.001"/>
+  <testcase name="parseBleHeartRate_uint8Format" classname="nl.runflow.app.RunFlowCoreTest" time="0.0"/>
+  <testcase name="haversineDistance_roughlyOneKilometer" classname="nl.runflow.app.RunFlowCoreTest" time="0.007"/>
+  <testcase name="heartRateZones_calculatedFromMaxHr" classname="nl.runflow.app.RunFlowCoreTest" time="0.001"/>
+  <testcase name="parseBleHeartRate_uint16Format" classname="nl.runflow.app.RunFlowCoreTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

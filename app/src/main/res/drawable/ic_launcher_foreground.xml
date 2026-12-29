@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Pulse / Running flow wave in electric lime -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,60 L38,60 L46,38 L56,70 L65,46 L72,60 L84,60"
+        android:strokeWidth="6"
+        android:strokeColor="#C6FF00"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Accent dot -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M78,36m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+</vector>
